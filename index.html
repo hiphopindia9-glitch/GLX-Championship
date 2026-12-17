@@ -851,31 +851,197 @@
     </div>
   </div>
 
-  <!-- REGISTER -->
-  <section class="registration-choice" id="register">
-    <h2 class="section-title">Register Now</h2>
-    <p>Online Qualifiers</p>
+  <!-- REGISTER & OFFICIAL RULES -->
+  <section class="registration-choice" id="register" aria-labelledby="register-heading">
+    <div class="register-container">
+      <div class="register-header">
+        <div class="reg-eyebrow-badge">
+          <span class="reg-eyebrow-dot" aria-hidden="true"></span>
+          <span>BANGKOK • JULY 7–11, 2027</span>
+        </div>
+        <h2 class="section-title" id="register-heading">Register Now</h2>
+        <p class="register-subtitle">
+          Choose your official 2027 competition track or workshop below. Review the matching rulebook and package details before submitting your form.
+        </p>
 
-    <div class="choice-buttons">
-      <!-- <a href="Battle.html" class="choice-btn">🔥 Battle Registration</a> -->
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSd6d4-ofhlwkJ0XavQ8LpQgSTT4R9EVFEQy5lg8NLntaxo8fQ/viewform?usp=sharing&ouid=110279043116762840091" target="_blank" class="choice-btn">🏆 Crew & Team Registration</a>
-      <!-- <a href="workshop.html" class="choice-btn">🎨 Workshop Registration</a> -->
-    </div>
+        <div class="reg-steps-bar" aria-label="Registration steps">
+          <div class="reg-step-item">
+            <span class="reg-step-num">01</span>
+            <a href="#rules" class="reg-step-link">Review Official Rules ↓</a>
+          </div>
+          <span class="reg-step-sep" aria-hidden="true"></span>
+          <div class="reg-step-item">
+            <span class="reg-step-num">02</span>
+            <button type="button" class="reg-step-btn" id="regFeeBtn">Check Package Details</button>
+          </div>
+          <span class="reg-step-sep" aria-hidden="true"></span>
+          <div class="reg-step-item">
+            <span class="reg-step-num">03</span>
+            <span class="reg-step-text">Submit Registration Form</span>
+          </div>
+        </div>
+      </div>
 
-    <!-- RULES & REGULATIONS -->
-    <div class="rules-download-container" id="rules">
-      <div class="rules-card">
-        <div class="rules-badge">MUST READ</div>
-        <h3>Official Rules & Regulations 2027</h3>
-        <p>Ensure you review the official guidelines, scoring criteria, and division details before submitting your registration.</p>
-        <a href="https://drive.google.com/file/d/1FWn00-4g9MydIVmMfrNUjXFIPoLfGVVD/view" target="_blank" rel="noopener noreferrer" class="rules-btn">
-          <svg class="download-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-            <polyline points="7 10 12 15 17 10"></polyline>
-            <line x1="12" y1="15" x2="12" y2="3"></line>
-          </svg>
-          View Official Rules
-        </a>
+      <!-- Registration Track Cards -->
+      <div class="register-grid">
+        <!-- World Crew -->
+        <article class="reg-card reg-card--crew">
+          <div class="reg-card-top">
+            <span class="reg-track-pill">Crew &amp; Mega Divisions</span>
+            <span class="live-tag">Forms Open</span>
+          </div>
+          <h3 class="reg-card-title">World Crew Registration</h3>
+          <p class="reg-card-desc">
+            Street Dance, OpenStyle, Country &amp; Cultural, Mini Crew, School/University, and Mega Crew stage ensembles.
+          </p>
+          <div class="reg-meta-chips">
+            <span class="reg-meta-chip">👥 3–40 Dancers</span>
+            <span class="reg-meta-chip">🏆 Junior, Teen &amp; Adult</span>
+          </div>
+          <div class="reg-card-footer">
+            <a href="https://forms.gle/WponpXchod3ZJXYg7" target="_blank" rel="noopener noreferrer" class="reg-cta-btn">
+              <span>World Crew Registration Form</span>
+              <span class="reg-cta-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="#rules-crew" class="reg-rules-link">Read Rules ↓</a>
+          </div>
+        </article>
+
+        <!-- World Afro -->
+        <article class="reg-card reg-card--afro">
+          <div class="reg-card-top">
+            <span class="reg-track-pill">Afro Culture</span>
+            <span class="live-tag">Forms Open</span>
+          </div>
+          <h3 class="reg-card-title">World Afro Registration</h3>
+          <p class="reg-card-desc">
+            Dedicated Afro division celebrating Afrobeats, Amapiano, Afro Crew choreography, and authentic movement.
+          </p>
+          <div class="reg-meta-chips">
+            <span class="reg-meta-chip">🌍 Afro Crew &amp; Showcases</span>
+            <span class="reg-meta-chip">🌟 All Age</span>
+          </div>
+          <div class="reg-card-footer">
+            <a href="https://forms.gle/2WYtCjMkYXadr8c96" target="_blank" rel="noopener noreferrer" class="reg-cta-btn">
+              <span>World Afro Registration Form</span>
+              <span class="reg-cta-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="#rules-afro" class="reg-rules-link">Read Rules ↓</a>
+          </div>
+        </article>
+
+        <!-- World Battle -->
+        <article class="reg-card reg-card--battle">
+          <div class="reg-card-top">
+            <span class="reg-track-pill">Cypher &amp; Freestyle</span>
+            <span class="live-tag">Forms Open</span>
+          </div>
+          <h3 class="reg-card-title">World Battle Registration</h3>
+          <p class="reg-card-desc">
+            Head-to-head freestyle cyphers across 2 vs 2 Openstyle, 2 vs 2 Afro, 5 vs 5 Afro, and 5 vs 5 Allstyle battles.
+          </p>
+          <div class="reg-meta-chips">
+            <span class="reg-meta-chip">⚔️ 2 vs 2 &amp; 5 vs 5</span>
+            <span class="reg-meta-chip">🔥 Junior &amp; Adult</span>
+          </div>
+          <div class="reg-card-footer">
+            <a href="https://forms.gle/9ZgscQRpuzLG3SrW7" target="_blank" rel="noopener noreferrer" class="reg-cta-btn">
+              <span>World Battle Registration Form</span>
+              <span class="reg-cta-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="#rules-battle" class="reg-rules-link">Read Rules ↓</a>
+          </div>
+        </article>
+
+        <!-- GLX Workshop -->
+        <article class="reg-card reg-card--workshop">
+          <div class="reg-card-top">
+            <span class="reg-track-pill">Training &amp; Masterclass</span>
+            <span class="live-tag">Forms Open</span>
+          </div>
+          <h3 class="reg-card-title">GLX Workshop Registration</h3>
+          <p class="reg-card-desc">
+            Train directly with international championship judges and world-renowned choreographers in Bangkok.
+          </p>
+          <div class="reg-meta-chips">
+            <span class="reg-meta-chip">✨ Masterclasses</span>
+            <span class="reg-meta-chip">🎯 All Skill Levels</span>
+          </div>
+          <div class="reg-card-footer">
+            <a href="https://forms.gle/MZNvNApsGq2RYCgi8" target="_blank" rel="noopener noreferrer" class="reg-cta-btn">
+              <span>GLX Workshop Registration Form</span>
+              <span class="reg-cta-arrow" aria-hidden="true">↗</span>
+            </a>
+            <!-- <span class="reg-rules-soon">Guidelines Soon</span> -->
+          </div>
+        </article>
+      </div>
+
+      <!-- RULES & REGULATIONS -->
+      <div class="rules-section" id="rules" aria-labelledby="rules-heading">
+        <div class="rules-section-header">
+          <div class="rules-badge">MUST READ</div>
+          <h3 class="rules-section-title" id="rules-heading">Official Rules &amp; Regulations 2027</h3>
+          <p class="rules-section-subtitle">
+            Ensure you review the official guidelines, scoring criteria, and division details before submitting your registration.
+          </p>
+        </div>
+
+        <div class="rules-grid">
+          <article class="rules-card rules-card--crew" id="rules-crew">
+            <div class="rules-card-top">
+              <span class="rules-track-tag">World Crew</span>
+              <span class="rules-format-tag">PDF Rulebook</span>
+            </div>
+            <h4>World Crew Championship</h4>
+            <p class="rules-card-sub">Official Rules &amp; Regulations 2027</p>
+            <p>Division eligibility, crew size limits, music duration, stage props, and official judging criteria.</p>
+            <a href="https://drive.google.com/file/d/1ZpFNzdr_kb5d0UP_9T1WGdtxUL0E_xIc/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="rules-btn">
+              <svg class="download-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>View Official Rules</span>
+            </a>
+          </article>
+
+          <article class="rules-card rules-card--afro" id="rules-afro">
+            <div class="rules-card-top">
+              <span class="rules-track-tag">World Afro</span>
+              <span class="rules-format-tag">PDF Rulebook</span>
+            </div>
+            <h4>World Afro Championship</h4>
+            <p class="rules-card-sub">Official Rules &amp; Regulations 2027</p>
+            <p>Afro division requirements, music guidelines, costume &amp; stage rules, and scoring breakdown.</p>
+            <a href="https://drive.google.com/file/d/1gkRk1T3qqYklLmOZltUzR8oMAV8aBQVn/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="rules-btn">
+              <svg class="download-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>View Official Rules</span>
+            </a>
+          </article>
+
+          <article class="rules-card rules-card--battle" id="rules-battle">
+            <div class="rules-card-top">
+              <span class="rules-track-tag">World Battle</span>
+              <span class="rules-format-tag">PDF Rulebook</span>
+            </div>
+            <h4>World Battle Championship</h4>
+            <p class="rules-card-sub">Official Rules &amp; Regulations 2027</p>
+            <p>Pre-selection formats, cypher round timings, tie-breakers, and scoring for 2 vs 2 &amp; 5 vs 5 battles.</p>
+            <a href="https://drive.google.com/file/d/1uLtMx6Kwt2v0M4-jNY9sRRLrEN0cvnx8/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="rules-btn">
+              <svg class="download-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>View Official Rules</span>
+            </a>
+          </article>
+        </div>
       </div>
     </div>
   </section>
@@ -961,7 +1127,7 @@
       </div>
 
       <!-- BOARD FEES HERO CARD -->
-      <div class="fee-board-card">
+      <!-- <div class="fee-board-card">
         <div class="fee-board-badge">PARTICULARS</div>
         <div class="fee-board-content">
           <div class="fee-board-info">
@@ -973,7 +1139,7 @@
             <span class="price-value">$65</span>
           </div>
         </div>
-      </div>
+      </div> -->
 
       <!-- TWO COLUMN LAYOUT: PACKAGES & CATEGORIES -->
       <div class="fee-columns">
@@ -1024,104 +1190,140 @@
           </div>
         </div>
 
-        <!-- RIGHT COLUMN: CATEGORY ENTRIES -->
+        <!-- RIGHT COLUMN: EARLY BIRD & SECTION FEES -->
         <div class="fee-column fee-column-categories">
-          <div class="column-header">
-            <h3>CATEGORY ENTRIES</h3>
-            <div class="column-legend">
-              <span class="legend-eb">Early Bird</span>
-              <span class="legend-post">Post EB</span>
+          <div class="column-header column-header--fees">
+            <h3>REGISTRATION FEES</h3>
+            <span class="fee-promo-pill">LIMITED-TIME EARLY BIRD DEALS!</span>
+          </div>
+
+          <div class="fee-tier-table-head" aria-hidden="true">
+            <span>Registration Period &amp; Dates</span>
+            <span class="tier-head-rate">Single Division</span>
+            <span class="tier-head-rate">Additional Division</span>
+          </div>
+
+          <div class="fee-tier-list">
+            <!-- SUPER EARLY BIRD -->
+            <div class="fee-tier-card is-featured">
+              <div class="tier-info">
+                <div class="tier-title-row">
+                  <h4>Super Early Bird</h4>
+                  <span class="tier-badge tier-badge--best">Best Deal • Save 40%</span>
+                </div>
+                <div class="tier-dates">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                  </svg>
+                  <span>15 Dec 2026 – 31 Jan 2027</span>
+                </div>
+              </div>
+              <div class="tier-rates">
+                <div class="tier-rate-box primary">
+                  <span class="tier-rate-label">One Crew/Team</span>
+                  <span class="tier-rate-price">$60</span>
+                </div>
+                <div class="tier-rate-box additional">
+                  <span class="tier-rate-label">Add'l Section</span>
+                  <span class="tier-rate-price">$30</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- EARLY BIRD PHASE 1 -->
+            <div class="fee-tier-card is-phase1">
+              <div class="tier-info">
+                <div class="tier-title-row">
+                  <h4>Early Bird – Phase 1</h4>
+                  <span class="tier-badge tier-badge--p1">Save 30%</span>
+                </div>
+                <div class="tier-dates">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                  </svg>
+                  <span>1 Feb – 15 Mar 2027</span>
+                </div>
+              </div>
+              <div class="tier-rates">
+                <div class="tier-rate-box primary">
+                  <span class="tier-rate-label">One Crew/Team</span>
+                  <span class="tier-rate-price">$70</span>
+                </div>
+                <div class="tier-rate-box additional">
+                  <span class="tier-rate-label">Add'l Section</span>
+                  <span class="tier-rate-price">$35</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- EARLY BIRD PHASE 2 -->
+            <div class="fee-tier-card is-phase2">
+              <div class="tier-info">
+                <div class="tier-title-row">
+                  <h4>Early Bird – Phase 2</h4>
+                  <span class="tier-badge tier-badge--p2">Save 20%</span>
+                </div>
+                <div class="tier-dates">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                  </svg>
+                  <span>16 Mar – 30 Apr 2027</span>
+                </div>
+              </div>
+              <div class="tier-rates">
+                <div class="tier-rate-box primary">
+                  <span class="tier-rate-label">One Crew/Team</span>
+                  <span class="tier-rate-price">$80</span>
+                </div>
+                <div class="tier-rate-box additional">
+                  <span class="tier-rate-label">Add'l Section</span>
+                  <span class="tier-rate-price">$40</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- REGULAR REGISTRATION -->
+            <div class="fee-tier-card is-regular">
+              <div class="tier-info">
+                <div class="tier-title-row">
+                  <h4>Regular Registration</h4>
+                  <span class="tier-badge tier-badge--reg">Standard</span>
+                </div>
+                <div class="tier-dates">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                  </svg>
+                  <span>1 May – 15 Jun 2027</span>
+                </div>
+              </div>
+              <div class="tier-rates">
+                <div class="tier-rate-box primary">
+                  <span class="tier-rate-label">One Crew/Team</span>
+                  <span class="tier-rate-price">$100</span>
+                </div>
+                <div class="tier-rate-box additional">
+                  <span class="tier-rate-label">Add'l Section</span>
+                  <span class="tier-rate-price">$50</span>
+                </div>
+              </div>
             </div>
           </div>
 
-          <!-- SINGLE CATEGORY -->
-          <div class="fee-item category-item">
-            <div class="cat-details">
-              <h4>Single Category</h4>
-              <span class="cat-type">1 Competitive Division</span>
-            </div>
-            <div class="rate-boxes">
-              <div class="rate-box early-bird">
-                <span class="rate-label">Early Bird</span>
-                <span class="rate-price">$35</span>
-              </div>
-              <div class="rate-box post-eb">
-                <span class="rate-label">Post EB</span>
-                <span class="rate-price">$50</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- TWO CATEGORIES -->
-          <div class="fee-item category-item">
-            <div class="cat-details">
-              <h4>Two Categories</h4>
-              <span class="cat-type">2 Competitive Divisions</span>
-            </div>
-            <div class="rate-boxes">
-              <div class="rate-box early-bird">
-                <span class="rate-label">Early Bird</span>
-                <span class="rate-price">$60</span>
-              </div>
-              <div class="rate-box post-eb">
-                <span class="rate-label">Post EB</span>
-                <span class="rate-price">$80</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- THREE CATEGORIES -->
-          <div class="fee-item category-item">
-            <div class="cat-details">
-              <h4>Three Categories</h4>
-              <span class="cat-type">3 Competitive Divisions</span>
-            </div>
-            <div class="rate-boxes">
-              <div class="rate-box early-bird">
-                <span class="rate-label">Early Bird</span>
-                <span class="rate-price">$80</span>
-              </div>
-              <div class="rate-box post-eb">
-                <span class="rate-label">Post EB</span>
-                <span class="rate-price">$120</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- BATTLE CATEGORY -->
-          <div class="fee-item category-item">
-            <div class="cat-details">
-              <h4>Battle Category</h4>
-              <span class="cat-type">Championship Battle Per Category</span>
-            </div>
-            <div class="rate-boxes">
-              <div class="rate-box early-bird">
-                <span class="rate-label">Early Bird</span>
-                <span class="rate-price">$25</span>
-              </div>
-              <div class="rate-box post-eb">
-                <span class="rate-label">Post EB</span>
-                <span class="rate-price">$30</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- SINGLE WORKSHOP -->
-          <div class="fee-item category-item">
-            <div class="cat-details">
-              <h4>Single Workshop</h4>
-              <span class="cat-type">1 Artist Masterclass Session</span>
-            </div>
-            <div class="rate-boxes">
-              <div class="rate-box early-bird">
-                <span class="rate-label">Early Bird</span>
-                <span class="rate-price">$25</span>
-              </div>
-              <div class="rate-box post-eb">
-                <span class="rate-label">Post EB</span>
-                <span class="rate-price">$30</span>
-              </div>
-            </div>
+          <div class="fee-tier-callout">
+            <span class="callout-icon" aria-hidden="true">⚡</span>
+            <p>Lock in <strong>Super Early Bird</strong> rates by <strong>31 Jan 2027</strong> to save <strong>$40</strong> on your primary section and <strong>$20</strong> on each additional section.</p>
           </div>
         </div>
       </div>
@@ -1617,11 +1819,18 @@
       }
     });
 
-    // Teaser Banner Package Details Button
+    // Teaser & Registration Package Details Buttons
     const expFeeBtn = document.getElementById('expFeeBtn');
     if (expFeeBtn && feeModal) {
       expFeeBtn.addEventListener('click', (e) => {
         e.preventDefault();
+        feeModal.classList.add('active');
+      });
+    }
+
+    const regFeeBtn = document.getElementById('regFeeBtn');
+    if (regFeeBtn && feeModal) {
+      regFeeBtn.addEventListener('click', () => {
         feeModal.classList.add('active');
       });
     }
