@@ -3211,6 +3211,22 @@ body.menu-open {
   --reg-gradient: linear-gradient(90deg, #ff6b35, #ff9f1c);
 }
 
+.reg-card--bollywood {
+  --reg-accent: #34f5c5;
+  --reg-accent-soft: rgba(52, 245, 197, 0.16);
+  --reg-accent-border: rgba(52, 245, 197, 0.5);
+  --reg-gradient: linear-gradient(90deg, #00d2a0, #34f5c5);
+}
+
+@media (min-width: 769px) {
+  .register-grid > .reg-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: calc(50% - 12px);
+    justify-self: center;
+  }
+}
+
 .reg-card-top {
   display: flex;
   align-items: center;
@@ -4045,7 +4061,7 @@ body.menu-open {
 
 .rules-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
   text-align: left;
 }
@@ -4107,6 +4123,13 @@ body.menu-open {
   --rules-accent-soft: rgba(227, 38, 255, 0.16);
   --rules-accent-border: rgba(227, 38, 255, 0.48);
   --rules-gradient: linear-gradient(90deg, #e326ff, #9d4edd);
+}
+
+.rules-card--bollywood {
+  --rules-accent: #34f5c5;
+  --rules-accent-soft: rgba(52, 245, 197, 0.16);
+  --rules-accent-border: rgba(52, 245, 197, 0.48);
+  --rules-gradient: linear-gradient(90deg, #00d2a0, #34f5c5);
 }
 
 .rules-card-top {
